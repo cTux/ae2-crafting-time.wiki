@@ -21,5 +21,5 @@ runtime-only and is not restored after reopening the world.
 
 *An active Pattern Provider lock prevents the next scheduled batch.*
 
-[Previous: NO POWER](Status-No-Power) | [Statuses](Statuses) |
+[Previous: NO CHANNEL](Status-No-Channel) | [Statuses](Statuses) |
 [Next: INPUT BLOCKED](Status-Input-Blocked) | [Delay diagnostics](Feature-Delay-Diagnostics)

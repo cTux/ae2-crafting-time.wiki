@@ -22,4 +22,4 @@ proof of this status.
 *The network has scheduled work but cannot pay the energy cost of its next dispatch.*
 
 [Previous: NO PROVIDER](Status-No-Provider) | [Statuses](Statuses) |
-[Next: LOCKED](Status-Locked) | [Delay diagnostics](Feature-Delay-Diagnostics)
+[Next: NO CHANNEL](Status-No-Channel) | [Delay diagnostics](Feature-Delay-Diagnostics)

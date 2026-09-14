@@ -20,5 +20,5 @@
 
 *Активне блокування провайдера зупиняє наступну заплановану партію.*
 
-[Назад: Немає енергії](Ukrainian-Status-No-Power) | [Стани](Ukrainian-Statuses) |
+[Назад: Немає каналу](Ukrainian-Status-No-Channel) | [Стани](Ukrainian-Statuses) |
 [Далі: Вхід заблоковано](Ukrainian-Status-Input-Blocked) | [Діагностика затримок](Ukrainian-Feature-Delay-Diagnostics)

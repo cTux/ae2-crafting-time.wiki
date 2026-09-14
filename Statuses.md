@@ -6,13 +6,14 @@ blocks it. Start at the top and use the first label you see:
 1. [NO SPACE](Status-No-Space)
 2. [NO PROVIDER](Status-No-Provider)
 3. [NO POWER](Status-No-Power)
-4. [LOCKED](Status-Locked)
-5. [INPUT BLOCKED](Status-Input-Blocked)
-6. [NO TARGET](Status-No-Target)
-7. [Waiting](Status-Waiting)
-8. [DELAYED](Status-Delayed)
-9. [No data yet](Status-No-Data-Yet)
-10. [A TTC estimate such as ~12s](Status-Estimated)
+4. [NO CHANNEL](Status-No-Channel)
+5. [LOCKED](Status-Locked)
+6. [INPUT BLOCKED](Status-Input-Blocked)
+7. [NO TARGET](Status-No-Target)
+8. [Waiting](Status-Waiting)
+9. [DELAYED](Status-Delayed)
+10. [No data yet](Status-No-Data-Yet)
+11. [A TTC estimate such as ~12s](Status-Estimated)
 
 The order matters. `NO SPACE` applies to stored output. The other blocking
 labels apply to scheduled batches; a row can still have an active batch that

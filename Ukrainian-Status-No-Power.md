@@ -21,4 +21,4 @@
 *Мережа має заплановану роботу, але не може оплатити наступне відправлення.*
 
 [Назад: Без провайдера](Ukrainian-Status-No-Provider) | [Стани](Ukrainian-Statuses) |
-[Далі: Заблоковано](Ukrainian-Status-Locked) | [Діагностика затримок](Ukrainian-Feature-Delay-Diagnostics)
+[Далі: Немає каналу](Ukrainian-Status-No-Channel) | [Діагностика затримок](Ukrainian-Feature-Delay-Diagnostics)
