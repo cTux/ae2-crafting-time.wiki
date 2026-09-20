@@ -21,5 +21,6 @@
 
 *Видимий TTC використовує вивчену швидкість для решти кількості рецепту.*
 
-[Назад: Даних ще немає](Ukrainian-Status-No-Data-Yet) | [Стани](Ukrainian-Statuses) |
+[Назад: Даних ще немає](Ukrainian-Status-No-Data-Yet) | [Далі: Циклічне](Ukrainian-Status-Recurrent) |
+[Стани](Ukrainian-Statuses) |
 [Оцінки часу](Ukrainian-Feature-Time-Estimates)

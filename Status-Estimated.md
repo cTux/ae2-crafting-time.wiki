@@ -21,5 +21,6 @@ shared load, recipe changes, and server performance can change the result.
 
 *The visible TTC uses learned throughput for the remaining recipe amount.*
 
-[Previous: No data yet](Status-No-Data-Yet) | [Statuses](Statuses) |
+[Previous: No data yet](Status-No-Data-Yet) | [Next: Recurrent](Status-Recurrent) |
+[Statuses](Statuses) |
 [Time estimates](Feature-Time-Estimates)
