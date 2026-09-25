@@ -2,6 +2,8 @@
 
 Server settings live in `<world>/serverconfig/ae2craftingtime-server.toml`. Starting a world creates this file if it is missing. In singleplayer, `<world>` is the save under `saves`; on a dedicated server, it is the world selected by `level-name`. Valid old server settings from `config/ae2craftingtime-common.toml` are copied into the new file, with defaults for the rest. The old file stays in place, and an existing world file is not rewritten on startup.
 
+Client options live in `config/ae2craftingtime-client.toml`. In Client → Appearance, **Text shadow** controls shadows on text drawn by AE2 Crafting Time. It is on by default. Turn it off for flatter text; AE2's own text keeps its original shadow setting. You can also set `textShadow = false` in the client file. Save with Done, or use Reset section or Reset all to restore the default.
+
 - `enabled` turns profiling and server-owned stats on or off.
 - `showInTree` controls Crafting Tree badges, tooltips, spacing, and clicks on
   supported pre-26 targets.
