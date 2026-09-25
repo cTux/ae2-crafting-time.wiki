@@ -4,6 +4,8 @@ Server settings live in `<world>/serverconfig/ae2craftingtime-server.toml`. Star
 
 Client options live in `config/ae2craftingtime-client.toml`. In Client → Appearance, **Text shadow** controls shadows on text drawn by AE2 Crafting Time. It is on by default. Turn it off for flatter text; AE2's own text keeps its original shadow setting. You can also set `textShadow = false` in the client file. Save with Done, or use Reset section or Reset all to restore the default.
 
+In Client → Appearance, **Badge background** is on by default. Turn it off to hide AE2 Crafting Time's dark rounded backgrounds while keeping the badge text visible. Your Badge opacity and Badge background color stay saved, so turning it back on restores your chosen look. This does not change AE2's own window, row, or tooltip backgrounds. You can also set `badgeBackground = false` in the client file. Done saves the switch; Cancel discards a draft change, and Reset section or Reset all turns it back on with the other appearance defaults.
+
 - `enabled` turns profiling and server-owned stats on or off.
 - `showInTree` controls Crafting Tree badges, tooltips, spacing, and clicks on
   supported pre-26 targets.
