@@ -1,6 +1,6 @@
 # Configuration
 
-Every loader uses `ae2craftingtime-common.toml`.
+Server settings live in `<world>/serverconfig/ae2craftingtime-server.toml`. Starting a world creates this file if it is missing. In singleplayer, `<world>` is the save under `saves`; on a dedicated server, it is the world selected by `level-name`. Valid old server settings from `config/ae2craftingtime-common.toml` are copied into the new file, with defaults for the rest. The old file stays in place, and an existing world file is not rewritten on startup.
 
 - `enabled` turns profiling and server-owned stats on or off.
 - `showInTree` controls Crafting Tree badges, tooltips, spacing, and clicks on
@@ -13,9 +13,7 @@ Every loader uses `ae2craftingtime-common.toml`.
 
 For example, set `maxSamples = 20` to retain a longer recent history. Restart
 the game or server after changing the sample window or outlier boundary because
-they are applied when the profiler is created. Invalid Fabric values keep the
-current/default value, and out-of-range numbers are clamped; Forge and NeoForge
-use their native config validation.
+they are applied when the profiler is created. Invalid fields keep their defaults; values outside the allowed ranges are rejected.
 
 ![Crafting Tree with TTC display enabled](images/features/crafting-tree-tooltip.png)
 
