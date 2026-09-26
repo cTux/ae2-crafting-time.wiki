@@ -8,6 +8,8 @@ In Client → Appearance, **Badge background** is on by default. Turn it off to 
 
 If **Badge background** and **Fast-to-slow colors** are both off, ordinary time estimates and compact amounts in Crafting Plan and Crafting Status use the same text color as AE2's nearby amounts, including on tinted rows. Collecting, waiting, delayed, and blocked labels keep their warning colors; compact amounts beside them use that color too. Your chosen colors and badge opacity stay saved when you turn either option off. This also applies to compact amounts when profiling is off.
 
+In Client → Appearance, **Show emoji** is on by default. It adds symbols to TTC times, status labels, tooltip headings, and local chat. Set `showEmoji = false` in `config/ae2craftingtime-client.toml` or turn it off in the options screen for text-only labels. Done saves it; Reset section or Reset all turns it back on. Each player controls their own display.
+
 - `enabled` turns profiling and server-owned stats on or off.
 - `showInTree` controls Crafting Tree badges, tooltips, spacing, and clicks on
   supported pre-26 targets.

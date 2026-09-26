@@ -23,6 +23,8 @@ amounts on one line, in that order: `4/10/200`. A missing amount is `-`; one amo
 amounts** starts off under **Options > Client > Displays**. Turn it on for the
 compact line in both windows. This setting works independently of row TTC.
 
+With Show emoji on, each displayed time value starts with ⏱, including approximate estimates, sample timings, chat, CPU cards and addon displays. For example, `~12s?` appears as `⏱ ~12s?`. Rates such as items/s are unchanged. Turn it off in Client → Appearance to keep the original text-only values.
+
 ![Crafting Plan with row and total TTC](images/features/crafting-plan-estimate.png)
 
 *Seeded test values show two learned recipe estimates and their known total.*
