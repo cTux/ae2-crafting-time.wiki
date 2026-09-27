@@ -25,7 +25,7 @@ amounts on one line, in that order: `4/10/200`. A missing amount is `-`; one amo
 amounts** starts off under **Options > Client > Displays**. Turn it on for the
 compact line in both windows. This setting works independently of row TTC.
 
-In Crafting Plan and Crafting Status rows, symbols match their text color. The Crafting Plan total uses the CPU details text color. Other screens keep their symbol colors.
+In Crafting Plan and Crafting Status rows, symbols match their text color. Ordinary row text uses AE2's default color without a badge and the light Total color with a badge. Red warnings and the fast-to-slow TTC colors stay as configured; tooltip colors do not change. The Crafting Plan total uses the CPU details text color without a badge and the light Total color with a badge. Other screens keep their symbol colors.
 
 With Show emoji on, each displayed time value starts with ⏱, including approximate estimates, sample timings, chat, CPU cards and addon displays. For example, `~12s?` appears as `⏱ ~12s?`. Rates such as items/s are unchanged. Turn it off in Client → Appearance to keep the original text-only values.
 
