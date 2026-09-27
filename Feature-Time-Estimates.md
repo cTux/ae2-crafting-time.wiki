@@ -17,6 +17,8 @@ can still finish in about ten seconds, while two dependent steps take about
 twenty. Estimates are not deadlines: machine speed, other work, and server load
 can change the result.
 
+When a total is known, the Crafting Status title shows `TTC: ⏱ ...` in its normal dark color instead of AE2's elapsed estimate. Without a total, it shows the normal CPU name. The red storage warning remains. Turn off **Crafting Status total** to restore AE2's title.
+
 With the same option on, Crafting Status puts available, crafting, and scheduled
 amounts on one line, in that order: `4/10/200`. A missing amount is `-`; one amount uses its `A`,
 `C`, or `S` prefix. Hover for the full labeled amounts. **Compact crafting
