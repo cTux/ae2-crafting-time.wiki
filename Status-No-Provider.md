@@ -1,6 +1,6 @@
-# NO PROVIDER
+# No provider
 
-**Label:** `NO PROVIDER`
+**Label:** `No provider`
 
 This appears on scheduled Crafting Status rows after AE2 cannot find the exact
 encoded pattern on a connected Pattern Provider. It outranks the other
@@ -16,9 +16,9 @@ The label clears after the next status refresh finds that exact pattern again,
 or when the job finishes or is cancelled. It does not name a specific provider,
 and another healthy recipe for the same output does not clear the missing one.
 
-![NO PROVIDER row and provider advice](images/statuses/crafting-status-no-provider.png)
+![No provider row and provider advice](images/statuses/crafting-status-no-provider.png)
 
 *The active batch can finish, but the remaining scheduled batches lost their pattern.*
 
-[Previous: NO SPACE](Status-No-Space) | [Statuses](Statuses) |
-[Next: NO POWER](Status-No-Power) | [Delay diagnostics](Feature-Delay-Diagnostics)
+[Previous: No space](Status-No-Space) | [Statuses](Statuses) |
+[Next: No power](Status-No-Power) | [Delay diagnostics](Feature-Delay-Diagnostics)

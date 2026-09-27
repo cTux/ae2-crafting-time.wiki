@@ -1,6 +1,6 @@
-# LOCKED
+# Locked
 
-**Label:** `LOCKED`
+**Label:** `Locked`
 
 This appears on scheduled Crafting Status rows after an attempted dispatch finds
 an active Pattern Provider crafting lock. Provider and power failures have
@@ -17,9 +17,9 @@ otherwise it expires after 20 server ticks and a refresh. Configuring a lock is
 not enough: the mod must observe it actively preventing a dispatch. The state is
 runtime-only and is not restored after reopening the world.
 
-![LOCKED row and crafting-lock advice](images/statuses/crafting-status-locked.png)
+![Locked row and crafting-lock advice](images/statuses/crafting-status-locked.png)
 
 *An active Pattern Provider lock prevents the next scheduled batch.*
 
-[Previous: NO CHANNEL](Status-No-Channel) | [Statuses](Statuses) |
-[Next: INPUT BLOCKED](Status-Input-Blocked) | [Delay diagnostics](Feature-Delay-Diagnostics)
+[Previous: No channel](Status-No-Channel) | [Statuses](Statuses) |
+[Next: Input blocked](Status-Input-Blocked) | [Delay diagnostics](Feature-Delay-Diagnostics)

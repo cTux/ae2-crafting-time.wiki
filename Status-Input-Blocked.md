@@ -1,6 +1,6 @@
-# INPUT BLOCKED
+# Input blocked
 
-**Label:** `INPUT BLOCKED`
+**Label:** `Input blocked`
 
 This appears on scheduled Crafting Status rows when a usable destination exists
 but blocking mode or an observed insertion rejection prevents dispatch. Higher
@@ -17,9 +17,9 @@ it expires after 20 server ticks and a refresh. Partial acceptance followed by a
 successful dispatch is not blocked input. The label does not identify which
 slot, side, or filter rejected the ingredients.
 
-![INPUT BLOCKED row and destination advice](images/statuses/crafting-status-input-blocked.png)
+![Input blocked row and destination advice](images/statuses/crafting-status-input-blocked.png)
 
 *The destination exists, but it is not accepting this pattern's inputs.*
 
-[Previous: LOCKED](Status-Locked) | [Statuses](Statuses) |
-[Next: NO TARGET](Status-No-Target) | [Delay diagnostics](Feature-Delay-Diagnostics)
+[Previous: Locked](Status-Locked) | [Statuses](Statuses) |
+[Next: No target](Status-No-Target) | [Delay diagnostics](Feature-Delay-Diagnostics)

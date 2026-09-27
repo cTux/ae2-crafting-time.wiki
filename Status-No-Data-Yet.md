@@ -20,5 +20,5 @@ keyed to the ME network and output. The first sample can still be low confidence
 
 *These plan rows have no retained timing sample yet.*
 
-[Previous: DELAYED](Status-Delayed) | [Statuses](Statuses) |
+[Previous: Delayed](Status-Delayed) | [Statuses](Statuses) |
 [Next: TTC estimate](Status-Estimated) | [Learning throughput](Feature-Learning-Throughput)

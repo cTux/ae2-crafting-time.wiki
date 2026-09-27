@@ -3,15 +3,15 @@
 Crafting Status labels explain what the selected CPU is doing or what currently
 blocks it. Start at the top and use the first label you see:
 
-1. [NO SPACE](Status-No-Space)
-2. [NO PROVIDER](Status-No-Provider)
-3. [NO POWER](Status-No-Power)
-4. [NO CHANNEL](Status-No-Channel)
-5. [LOCKED](Status-Locked)
-6. [INPUT BLOCKED](Status-Input-Blocked)
-7. [NO TARGET](Status-No-Target)
+1. [No space](Status-No-Space)
+2. [No provider](Status-No-Provider)
+3. [No power](Status-No-Power)
+4. [No channel](Status-No-Channel)
+5. [Locked](Status-Locked)
+6. [Input blocked](Status-Input-Blocked)
+7. [No target](Status-No-Target)
 8. [Waiting](Status-Waiting)
-9. [DELAYED](Status-Delayed)
+9. [Delayed](Status-Delayed)
 10. [No data yet](Status-No-Data-Yet)
 11. [A TTC estimate such as ~12s](Status-Estimated)
 
@@ -25,9 +25,9 @@ doesn't change whether you can start the job. Like the other mod status labels,
 it uses your Badge background color and opacity. Turning Badge background off
 hides the rounded fill while keeping the text visible.
 
-With Show emoji on, ⏱ marks each time value; ⌛ marks Waiting; ℹ marks No data yet and informational details. Gold ⚠ marks DELAYED, low confidence, Stored variant, and expired provider links. Red ⚠ marks NO PROVIDER, NO CHANNEL, NO TARGET, INPUT BLOCKED, LOCKED, and NO SPACE; red ⚡ marks NO POWER. ↻ marks Recurrent, → marks locate hints and throughput, ⚙ marks suggestions, and ✓ marks a successful stats reset. Full labels remain visible beside the symbols. Turn Show emoji off in Client → Appearance for text-only labels.
+With Show emoji on, ⏱ marks each time value; ⌛ marks Waiting; ℹ marks No data yet and informational details. Gold ⚠ marks Delayed, low confidence, Stored variant, and expired provider links. Red ⚠ marks No provider, No channel, No target, Input blocked, Locked, and No space; red ⚡ marks No power. ↻ marks Recurrent, → marks locate hints and throughput, ⚙ marks suggestions, and ✓ marks a successful stats reset. Full labels remain visible beside the symbols. Turn Show emoji off in Client → Appearance for text-only labels.
 
-The order matters. `NO SPACE` applies to stored output. The other blocking
+The order matters. `No space` applies to stored output. The other blocking
 labels apply to scheduled batches; a row can still have an active batch that
 finishes while its next batch is blocked. The mod reports observed conditions,
 not a diagnosis of a particular machine.
