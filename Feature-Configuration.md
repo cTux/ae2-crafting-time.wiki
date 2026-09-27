@@ -2,6 +2,8 @@
 
 Server settings live in `<world>/serverconfig/ae2craftingtime-server.toml`. Starting a world creates this file if it is missing. In singleplayer, `<world>` is the save under `saves`; on a dedicated server, it is the world selected by `level-name`. Valid old server settings from `config/ae2craftingtime-common.toml` are copied into the new file, with defaults for the rest. The old file stays in place, and an existing world file is not rewritten on startup.
 
+**Detect recurrent ingredients** in Server → Diagnostics is off by default. Turn it on to mark proven recipe loops as Recurrent in Crafting Plan, or set `recurrentDetection = true` in the server file. Existing files that explicitly enable it keep that choice; Reset returns it to off.
+
 Client options live in `config/ae2craftingtime-client.toml`. In Client → Appearance, **Text shadow** controls shadows on text drawn by AE2 Crafting Time. It is off by default. Turn it on for shadowed text; AE2's own text keeps its original shadow setting. You can also set `textShadow = true` in the client file. Save with Done, or use Reset section or Reset all to restore the default.
 
 In Client → Appearance, **Badge background** is off by default. Turn it on to show AE2 Crafting Time's dark rounded backgrounds while keeping the badge text visible. Your Badge opacity and Badge background color stay saved, so turning it on restores your chosen look. This does not change AE2's own window, row, or tooltip backgrounds. You can also set `badgeBackground = true` in the client file. Done saves the switch; Cancel discards a draft change, and Reset section or Reset all restores the default.
