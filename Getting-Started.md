@@ -17,5 +17,18 @@ A row's time describes the requested crafting amount for that output, not just o
 
 The mod learns on the server, including in singleplayer, and saves its timing history with the world. Reading this guide does not start crafts, clear samples, or change your network.
 
+## Installing on a client or server
+
+Install the build for your Minecraft version and loader, alongside its required AE2 dependencies. Crafting Time can be installed on both sides, only on the server, only on the client, or on neither side:
+
+- **Both:** You see Crafting Time estimates and other features.
+- **Server only:** The server profiles crafts and saves its history. Players without the mod see AE2's native screens.
+- **Client only:** You see AE2's native screens on servers without the mod. Crafting Time features return when you join a server that has it.
+- **Neither:** AE2 works normally.
+
+You can switch servers without restarting your client. Crafting Time does not send its custom packets to a peer without the mod, and your client preferences stay saved while its features are unavailable.
+
+On Fabric 1.20.1, the guide recipe now makes a marked vanilla book. Back up your world and player data before upgrading: older `ae2craftingtime:guide` items may be lost when inventories load because that item ID was removed. Craft new guide books after upgrading.
+
 [Back to the introduction](Home) | [Next: Features](Features) |
 [Statuses](Statuses)
