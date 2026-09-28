@@ -21,4 +21,4 @@ and it has no learned timing threshold.
 *The output is scheduled behind work that has not produced its required input yet.*
 
 [Previous: No target](Status-No-Target) | [Statuses](Statuses) |
-[Next: Delayed](Status-Delayed) | [Delay diagnostics](Feature-Delay-Diagnostics)
+[Next: Chance output](Status-Chance-Output) | [Delay diagnostics](Feature-Delay-Diagnostics)

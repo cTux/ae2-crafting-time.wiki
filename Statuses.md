@@ -11,9 +11,10 @@ blocks it. Start at the top and use the first label you see:
 6. [Input blocked](Status-Input-Blocked)
 7. [No target](Status-No-Target)
 8. [Waiting](Status-Waiting)
-9. [Delayed](Status-Delayed)
-10. [No data yet](Status-No-Data-Yet)
-11. [A TTC estimate such as ~12s](Status-Estimated)
+9. [Chance output](Status-Chance-Output)
+10. [Delayed](Status-Delayed)
+11. [No data yet](Status-No-Data-Yet)
+12. [A TTC estimate such as ~12s](Status-Estimated)
 
 Crafting Plan has one separate diagnosis before you submit a job:
 [Recurrent](Status-Recurrent). It reports a proven recipe self-dependency, not a
@@ -25,7 +26,7 @@ doesn't change whether you can start the job. Like the other mod status labels,
 it uses your Badge background color and opacity. Turning Badge background off
 hides the rounded fill while keeping the text visible.
 
-With Show emoji on, ⏱ marks each time value; ⌛ marks Waiting; ℹ marks No data yet and informational details. Gold ⚠ marks Delayed, low confidence, Stored variant, and expired provider links. Red ⚠ marks No provider, No channel, No target, Input blocked, Locked, and No space; red ⚡ marks No power. ↻ marks Recurrent, → marks locate hints and throughput, ⚙ marks suggestions, and ✓ marks a successful stats reset. Full labels remain visible beside the symbols. Turn Show emoji off in Client → Appearance for text-only labels.
+With Show emoji on, ⏱ marks each time value; ⌛ marks Waiting; ℹ marks No data yet and informational details. Gold ⚠ marks Delayed, low confidence, Stored variant, and expired provider links. Red ⚠ marks Chance output, No provider, No channel, No target, Input blocked, Locked, and No space; red ⚡ marks No power. ↻ marks Recurrent, → marks locate hints and throughput, ⚙ marks suggestions, and ✓ marks a successful stats reset. Full labels remain visible beside the symbols. Turn Show emoji off in Client → Appearance for text-only labels.
 
 The order matters. `No space` applies to stored output. The other blocking
 labels apply to scheduled batches; a row can still have an active batch that

@@ -21,4 +21,4 @@
 *Результат заплановано після роботи, яка ще не створила потрібний складник.*
 
 [Назад: Немає приймача](Ukrainian-Status-No-Target) | [Стани](Ukrainian-Statuses) |
-[Далі: ЗАТРИМКА](Ukrainian-Status-Delayed) | [Діагностика затримок](Ukrainian-Feature-Delay-Diagnostics)
+[Далі: Випадковий вихід](Ukrainian-Status-Chance-Output) | [Діагностика затримок](Ukrainian-Feature-Delay-Diagnostics)
