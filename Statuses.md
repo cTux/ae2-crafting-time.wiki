@@ -28,6 +28,8 @@ hides the rounded fill while keeping the text visible.
 
 With Show emoji on, ⏱ marks each time value; ⌛ marks Waiting; ℹ marks No data yet and informational details. Gold ⚠ marks Delayed, low confidence, Stored variant, and expired provider links. Red ⚠ marks Chance output, No provider, No channel, No target, Input blocked, Locked, and No space; red ⚡ marks No power. ↻ marks Recurrent, → marks locate hints and throughput, ⚙ marks suggestions, and ✓ marks a successful stats reset. Full labels remain visible beside the symbols. Turn Show emoji off in Client → Appearance for text-only labels.
 
+Red status labels use normal-weight text, including their tooltip headings.
+
 The order matters. `No space` applies to stored output. The other blocking
 labels apply to scheduled batches; a row can still have an active batch that
 finishes while its next batch is blocked. The mod reports observed conditions,
