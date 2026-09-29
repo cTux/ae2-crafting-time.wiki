@@ -21,8 +21,9 @@ More inputs improve average yield but cannot guarantee the promised amount.
 Cancel and correct a job that can no longer finish.
 
 The client **Chance output status** and server **Detect chance outputs** options
-can each turn this diagnosis off. Show emoji removes the symbol but keeps the
-red label. Badge background controls the row's rounded background.
+are both off by default. Turn on both to use this diagnosis. Show emoji removes
+the symbol but keeps the red label. Badge background controls the row's
+rounded background.
 
 ![Red chance output status after 60 returned items](images/statuses/crafting-status-chance-output-row.png)
 
