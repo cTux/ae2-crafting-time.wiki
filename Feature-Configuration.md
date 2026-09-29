@@ -12,6 +12,14 @@ You can also edit the files by hand. Stop the client before editing its client f
 
 **Detect recurrent ingredients** in Server → Diagnostics is off by default. Turn it on to mark proven recipe loops as Recurrent in Crafting Plan, or set `recurrentDetection = true` in the server file. Existing files that explicitly enable it keep that choice; Reset returns it to off.
 
+**Chance output status** in Client → Warnings and **Detect chance outputs** in
+Server → Diagnostics are experimental and off by default. Turn on both to use
+the diagnosis. It currently supports only the Mekanism Precision Sawmill on
+Minecraft 1.20.1 Forge, with a direct Pattern Provider and a matching live
+recipe. Other machines still show Delayed. Support may expand as more machine
+recipes can be verified. Existing saved choices stay as set; Reset turns both
+options off. See [Chance output](Status-Chance-Output) for details.
+
 Client options live in `config/ae2craftingtime-client.toml`. In Client → Appearance, **Text shadow** controls shadows on text drawn by AE2 Crafting Time. It is off by default. Turn it on for shadowed text; AE2's own text keeps its original shadow setting. You can also set `textShadow = true` in the client file. Save with Done, or use Reset section or Reset all to restore the default.
 
 In Client → Appearance, **Badge background** is off by default. Turn it on to show AE2 Crafting Time's dark rounded backgrounds while keeping the badge text visible. Your Badge opacity and Badge background color stay saved, so turning it on restores your chosen look. This does not change AE2's own window, row, or tooltip backgrounds. You can also set `badgeBackground = true` in the client file. Done saves the switch; Cancel discards a draft change, and Reset section or Reset all restores the default.

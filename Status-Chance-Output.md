@@ -1,5 +1,9 @@
 # Chance output
 
+This diagnosis is experimental. It currently works only for the Mekanism
+Precision Sawmill on Minecraft 1.20.1 Forge. Other machines may be supported
+later once their live recipe chances can be verified.
+
 **Label:** `Chance output` (normal-weight red `⚠ Chance output` with Show emoji on).
 
 A processing pattern promises an output that the connected machine produces
