@@ -13,10 +13,11 @@ steps quickly.
 7. [Details and reset](Feature-Details-And-Reset)
 8. [Saved history](Feature-Saved-History)
 9. [Configuration](Feature-Configuration)
-10. [AE2: Crafting Tree](Feature-Crafting-Tree)
-11. [ME Requester](Feature-Me-Requester)
-12. [Addon support](Feature-Addon-Support)
-13. [The guide book](Feature-Guide-Book)
+10. [Crafting suspension](Feature-Crafting-Suspension)
+11. [AE2: Crafting Tree](Feature-Crafting-Tree)
+12. [ME Requester](Feature-Me-Requester)
+13. [Addon support](Feature-Addon-Support)
+14. [The guide book](Feature-Guide-Book)
 
 [Introduction](Home) | [Chapter 1](Getting-Started) |
 [Chapter 3: Statuses](Statuses)

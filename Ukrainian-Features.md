@@ -12,10 +12,11 @@
 7. [Подробиці та скидання](Ukrainian-Feature-Details-And-Reset)
 8. [Збережена історія](Ukrainian-Feature-Saved-History)
 9. [Налаштування](Ukrainian-Feature-Configuration)
-10. [AE2: Crafting Tree](Ukrainian-Feature-Crafting-Tree)
-11. [ME Requester](Ukrainian-Feature-Me-Requester)
-12. [Підтримка аддонів](Ukrainian-Feature-Addon-Support)
-13. [Посібник](Ukrainian-Feature-Guide-Book)
+10. [Призупинення крафту](Ukrainian-Feature-Crafting-Suspension)
+11. [AE2: Crafting Tree](Ukrainian-Feature-Crafting-Tree)
+12. [ME Requester](Ukrainian-Feature-Me-Requester)
+13. [Підтримка аддонів](Ukrainian-Feature-Addon-Support)
+14. [Посібник](Ukrainian-Feature-Guide-Book)
 
 [Вступ](Ukrainian) | [Розділ 1](Ukrainian-Getting-Started) |
 [Розділ 3: Стани](Ukrainian-Statuses)
