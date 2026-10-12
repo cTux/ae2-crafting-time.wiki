@@ -1,8 +1,9 @@
 # Details and reset
 
-Ctrl-click publishes both per-tick and per-second throughput without compact
+Upcoming in PR #694: Ctrl-click publishes average/latest times in ms and per-second throughput without compact
 suffixes, exponent notation or two-decimal rounding. The requested amount stays
 an exact integer. Full rates show the decimal precision stored by the profiler.
+When sample times are unavailable, the report uses amounts/ms and amounts/s.
 Everyone on the server can see the message; the existing chat switch and
 cooldown still apply.
 
@@ -24,3 +25,4 @@ hides both details and the reset confirmation, but the reset still happens.
 
 [Previous: Sorting and colors](Feature-Sorting-And-Colors) | [Features](Features) |
 [Next: Saved history](Feature-Saved-History) | [Confidence](Feature-Confidence)
+
