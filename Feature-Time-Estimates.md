@@ -35,3 +35,14 @@ With Show emoji on, each displayed time value starts with ⏱, including approxi
 
 [Features](Features) | [Next: Learning throughput](Feature-Learning-Throughput) |
 [Make your first estimate](Getting-Started)
+
+## Upcoming millisecond estimates
+
+[Issue #692](https://github.com/cTux/ae2-crafting-time/issues/692) changes times
+below one second to ms and replaces sample tick timings with ms (one tick = 50ms).
+The minimum numeric display is `5ms`; fractional ms round up for display.
+Reliable TTC of 5ms or less shows green `🥇Instant`. Low confidence shows `5ms?`.
+**Instant status** starts on under **Options > Client > Displays**; Off restores
+numeric time. **Show emoji** hides only the medal. Chat recipients use their own
+settings, and incomplete or unreliable totals never show Instant.
+These changes are being implemented and are not yet part of a published release.
