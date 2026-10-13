@@ -19,6 +19,13 @@ can change the result.
 
 When a total is known, the Crafting Status title shows `TTC: ⏱ ...` in its normal dark color instead of AE2's elapsed estimate. Without a total, it shows the normal CPU name. The red storage warning remains. Turn off **Crafting Status total** to restore AE2's title.
 
+At GUI scale 1, Crafting Plan and Crafting Status use one wider column so row
+text stays readable. Fewer rows fit at once; scroll to reach the rest. A line
+that is too long for its cell shows an ellipsis, with the full line on hover.
+CPU-card TTC also uses full-size text at scale 1. If its preview ends in an
+ellipsis, hover the card for the complete estimate. Other GUI scales keep their
+usual layout. The row and CPU-card display options control these corrections.
+
 With the same option on, Crafting Status puts available, crafting, and scheduled
 amounts on one line, in that order: `4/10/200`. A missing amount is `-`; one amount uses its `A`,
 `C`, or `S` prefix. Hover for the full labeled amounts. **Compact crafting
