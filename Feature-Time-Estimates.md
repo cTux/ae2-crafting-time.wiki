@@ -17,7 +17,7 @@ can still finish in about ten seconds, while two dependent steps take about
 twenty. Estimates are not deadlines: machine speed, other work, and server load
 can change the result.
 
-When a total is known, the Crafting Status title shows `TTC: ⏱ ...` in its normal dark color instead of AE2's elapsed estimate. Without a total, it shows the normal CPU name. The red storage warning remains. Turn off **Crafting Status total** to restore AE2's title.
+When a total is known, the Crafting Status title shows `TTC: ⌚ ...` in its normal dark color instead of AE2's elapsed estimate. Without a total, it shows the normal CPU name. The red storage warning remains. Turn off **Crafting Status total** to restore AE2's title.
 
 At GUI scale 1, Crafting Plan and Crafting Status use one wider column so row
 text stays readable. Fewer rows fit at once; scroll to reach the rest. A line
@@ -34,7 +34,7 @@ compact line in both windows. This setting works independently of row TTC.
 
 In Crafting Plan and Crafting Status rows, symbols match their text color. Ordinary row text uses AE2's default color without a badge and the light Total color with a badge. Red warnings and the fast-to-slow TTC colors stay as configured; tooltip colors do not change. The Crafting Plan total uses the CPU details text color without a badge and the light Total color with a badge. Other screens keep their symbol colors.
 
-With Show emoji on, each displayed time value starts with ⏱, including approximate estimates, sample timings, chat, CPU cards and addon displays. For example, `~12s?` appears as `⏱ ~12s?`. Rates such as items/s are unchanged. Turn it off in Client → Appearance to keep the original text-only values.
+With Show emoji on, each displayed time value starts with ⌚, including approximate estimates, sample timings, chat, CPU cards and addon displays. For example, `~12s?` appears as `⌚ ~12s?`. Rates such as items/s are unchanged. Turn it off in Client → Appearance to keep the original text-only values.
 
 ![Crafting Plan with row and total TTC](images/features/crafting-plan-estimate.png)
 

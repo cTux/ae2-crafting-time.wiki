@@ -26,7 +26,7 @@ doesn't change whether you can start the job. Like the other mod status labels,
 it uses your Badge background color and opacity. Turning Badge background off
 hides the rounded fill while keeping the text visible.
 
-With Show emoji on, ⏱ marks each time value; ⌛ marks Waiting; ℹ marks No data yet and informational details. Gold ⚠ marks Delayed, low confidence, Stored variant, and expired provider links. Red ⚠ marks Chance output, No provider, No channel, No target, Input blocked, Locked, and No space; red ⚡ marks No power. ↻ marks Recurrent, → marks locate hints and throughput, ⚙ marks suggestions, and ✓ marks a successful stats reset. Full labels remain visible beside the symbols. Turn Show emoji off in Client → Appearance for text-only labels.
+With Show emoji on, ⌚ marks each time value; ⌛ marks Waiting; ℹ marks No data yet and informational details. Gold ⚠ marks Delayed, low confidence, Stored variant, and expired provider links. Red ⚠ marks Chance output, No provider, No channel, No target, Input blocked, Locked, and No space; red ⚡ marks No power. ↻ marks Recurrent, → marks locate hints and throughput, ⚙ marks suggestions, and ✓ marks a successful stats reset. Full labels remain visible beside the symbols. Turn Show emoji off in Client → Appearance for text-only labels.
 
 Red status labels use normal-weight text, including their tooltip headings.
 
