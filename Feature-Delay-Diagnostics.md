@@ -1,9 +1,9 @@
 # Delay diagnostics
 
-Crafting Status replaces TTC with red **DELAYED** only when pending work has
-learned history and no accepted output has arrived for both the fixed idle
-threshold and at least twice its normal production-window duration. Any partial
-output restarts the timer.
+Crafting Status shows red **DELAYED** when active work has learned history
+and no accepted output has arrived for both configured thresholds: at least
+10 seconds and twice the learned average completion interval by default.
+Server Options can change both thresholds. Partial output restarts the timer.
 
 Hover the row to see its estimate, idle time, active and scheduled amounts, and
 recent parallel-slot use. Advice follows the evidence: free recent slots can
@@ -19,8 +19,7 @@ warning without a valid provider has no world marker. Click a provider link in
 chat to see rainbow borders and a red sky beam for the same 15 seconds. A
 Crafting Status row double-click shows only the rainbow borders. The beam can
 be seen through blocks above an underground provider. Leaving the world clears
-temporary highlights; current warning plates return after the server checks
-the craft again.
+temporary highlights; current warning plates return after the server checks the craft again.
 
 ![Delayed output diagnostics tooltip](images/features/crafting-status-ttc-bottleneck-diagnostics.png)
 

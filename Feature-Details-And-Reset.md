@@ -1,9 +1,8 @@
 # Details and reset
 
-Upcoming in PR #694: Ctrl-click publishes average/latest times in ms and per-second throughput without compact
+Ctrl-click publishes average/latest times in ms and per-second throughput without compact
 suffixes, exponent notation or two-decimal rounding. The requested amount stays
 an exact integer. Full rates show the decimal precision stored by the profiler.
-When sample times are unavailable, the report uses amounts/ms and amounts/s.
 Everyone on the server can see the message; the existing chat switch and
 cooldown still apply.
 
@@ -14,7 +13,7 @@ your current AE2 network. The mouse button is configurable and defaults to left
 click.
 
 For example, reset an output after permanently replacing a slow machine setup.
-The next request shows no estimate until new production windows are learned.
+The next request shows no estimate until new completion intervals are learned.
 Reset is server-validated, works only for an eligible target with retained
 samples, and has a short per-player message cooldown. Turning chat messages off
 hides both details and the reset confirmation, but the reset still happens.
