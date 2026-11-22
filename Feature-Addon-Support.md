@@ -25,6 +25,19 @@ screens do not automatically gain badges unless a dedicated UI integration is
 listed separately. Installed addon versions may require a restart before the
 compatible integration is selected.
 
+## NeoEco Status
+
+On Forge 1.20.1 with NeoEco 20.5.9 or 20.5.10, Status can show a time to
+craft (TTC) for each active or scheduled item with learned timing. The ETA
+at the top covers the selected ECO CPU's whole job. Stored-only items and
+items without timing history keep their usual quantity labels.
+
+The Crafting Time setting **Crafting Status row times** controls the item estimates in
+both the grid and the hover card. Hover an item to see its full estimate
+when the cell is crowded.
+
+Development build: [PR #768 and verification](https://github.com/cTux/ae2-crafting-time/pull/768).
+
 ![Optional Crafting Tree integration using shared TTC data](images/features/crafting-tree-tooltip.png)
 
 *The seeded Crafting Tree tooltip demonstrates an optional addon reading the same server-owned statistics.*
